@@ -1,0 +1,19 @@
+[project]
+name = "prot"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "doxa",
+    "matplotlib>=3.11.2",
+]
+
+[tool.uv.sources]
+doxa = { git = "https://github.com/propstore/doxa.git" }
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
